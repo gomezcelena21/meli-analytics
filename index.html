@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meli Analytics 2026</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header class="header">
+
+            <div class="logo">
+                <img src="assets/logo.png" alt="Logo Meli Analytics">
+                <div>
+                    <h2>Meli Analytics 2026</h2>
+                    <span class="project-date">
+                        Junio 2026 • Data Analytics Portfolio Project
+                    </span>
+        </div>
+    </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#marketplace">Marketplace</a></li>
+                <li><a href="#celulares">Celulares</a></li>
+                <li><a href="#notebooks">Notebooks</a></li>
+                <li><a href="#conclusiones">Conclusiones</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Meli Analytics 2026</h1>
+
+            <p>
+                Proyecto de Data Analytics enfocado en el análisis exploratorio
+                de publicaciones y ventas dentro del marketplace argentino.
+            </p>
+
+                <div class="hero-kpis">
+
+                <div class="kpi-card">
+                    <h3>2.000</h3>
+                    <p>Productos</p>
+                </div>
+
+                <div class="kpi-card">
+                    <h3>20</h3>
+                    <p>Categorías</p>
+                </div>
+
+                <div class="kpi-card">
+                    <h3>494.340</h3>
+                    <p>Ventas Totales</p>
+                </div>
+
+                <div class="kpi-card">
+                    <h3>62,1%</h3>
+                    <p>Envío Gratis</p>
+                </div>
+
+            </div>
+
+            <div class="hero-highlight">
+
+                <h3>Hallazgo Principal</h3>
+
+                <p>
+                    Buenos Aires concentra la mayor actividad comercial del marketplace,
+                    mientras que las categorías tecnológicas presentan los precios promedio
+                    más elevados del ecosistema analizado.
+                </p>
+
+            </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- METODOLOGÍA -->
+    <!-- ========================= -->
+
+    <section class="methodology">
+
+        <h2>Metodología</h2>
+
+        <div class="method-grid">
+
+            <div class="method-card">
+                <h3>Objetivo</h3>
+                <p>
+                    Identificar patrones comerciales,
+                    comportamiento de ventas,
+                    distribución geográfica y posicionamiento
+                    de marcas y categorías.
+                </p>
+            </div>
+
+            <div class="method-card">
+                <h3>Dataset</h3>
+                <p>
+                    Publicaciones y ventas de Mercado Libre
+                    utilizadas con fines educativos
+                    y de portfolio.
+                </p>
+            </div>
+
+            <div class="method-card">
+                <h3>Herramientas</h3>
+                <p>
+                    Power BI • Excel • HTML5 • CSS3 • JavaScript • Chart.js
+                </p>
+            </div>
+
+            <div class="method-card">
+                <h3>Alcance</h3>
+                <p>
+                    Análisis descriptivo y exploratorio.
+                    No se utilizaron modelos predictivos.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MARKETPLACE -->
+    <!-- ========================= -->
+
+    <section id="marketplace" class="dashboard-section">
+
+        <h2>Marketplace</h2>
+
+        <div class="kpi-container">
+
+            <div class="kpi-card">
+                <h3>2.000</h3>
+                <p>Productos</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>20</h3>
+                <p>Categorías</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>$362.000</h3>
+                <p>Precio Promedio</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>494.340</h3>
+                <p>Ventas Totales</p>
+            </div>
+
+        </div>
+
+        <div class="charts-grid">
+
+            <div class="chart-card">
+                <h3>Ventas por Categoría</h3>
+                <canvas id="marketSalesChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Precio Promedio por Categoría</h3>
+                <canvas id="marketPriceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Publicaciones por Provincia</h3>
+                <canvas id="marketProvinceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>% Envío Gratis</h3>
+                <canvas id="marketShippingChart"></canvas>
+            </div>
+
+        </div>
+
+        <div class="insights">
+            <h3>Principales Hallazgos</h3>
+
+            <ul>
+                <li>Salud lidera las ventas del marketplace.</li>
+                <li>Notebooks presenta el mayor precio promedio.</li>
+                <li>Alimentos es la categoría más accesible.</li>
+                <li>Buenos Aires concentra la mayor cantidad de publicaciones.</li>
+                <li>Las categorías de consumo masivo muestran altos niveles de envío gratuito.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CELULARES -->
+    <!-- ========================= -->
+
+    <section id="celulares" class="dashboard-section">
+
+        <h2>Celulares</h2>
+
+        <div class="kpi-container">
+
+            <div class="kpi-card">
+                <h3>500</h3>
+                <p>Publicaciones</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>$1.200.000</h3>
+                <p>Precio Promedio</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>109.340</h3>
+                <p>Ventas Totales</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>67,2%</h3>
+                <p>Envío Gratis</p>
+            </div>
+
+        </div>
+
+        <div class="charts-grid">
+
+            <div class="chart-card">
+                <h3>Ventas por Marca</h3>
+                <canvas id="cellBrandChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Precio Promedio por Marca</h3>
+                <canvas id="cellPriceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Ventas por Provincia</h3>
+                <canvas id="cellProvinceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Envío Gratis</h3>
+                <canvas id="cellShippingChart"></canvas>
+            </div>
+
+        </div>
+
+        <div class="insights">
+            <h3>Principales Hallazgos</h3>
+
+            <ul>
+                <li>Samsung lidera las ventas del segmento.</li>
+                <li>Apple posee el mayor precio promedio.</li>
+                <li>TCL se posiciona como la alternativa más económica.</li>
+                <li>Buenos Aires lidera ampliamente el volumen comercial.</li>
+                <li>Más de dos tercios de las publicaciones incluyen envío gratuito.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- NOTEBOOKS -->
+    <!-- ========================= -->
+
+    <section id="notebooks" class="dashboard-section">
+
+        <h2>Notebooks</h2>
+
+        <div class="kpi-container">
+
+            <div class="kpi-card">
+                <h3>500</h3>
+                <p>Publicaciones</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>$2.100.000</h3>
+                <p>Precio Promedio</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>61.790</h3>
+                <p>Ventas Totales</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>58,6%</h3>
+                <p>Envío Gratis</p>
+            </div>
+
+        </div>
+
+        <div class="charts-grid">
+
+            <div class="chart-card">
+                <h3>Ventas por Marca</h3>
+                <canvas id="noteBrandChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Precio Promedio por Marca</h3>
+                <canvas id="notePriceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Ventas por Provincia</h3>
+                <canvas id="noteProvinceChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Envío Gratis</h3>
+                <canvas id="noteShippingChart"></canvas>
+            </div>
+
+        </div>
+
+        <div class="insights">
+            <h3>Principales Hallazgos</h3>
+
+            <ul>
+                <li>Acer lidera las ventas dentro de la categoría.</li>
+                <li>Apple mantiene el mayor precio promedio.</li>
+                <li>Existe una amplia diferencia entre segmentos premium y económicos.</li>
+                <li>Buenos Aires concentra el mayor volumen de ventas.</li>
+                <li>La mayoría de las publicaciones ofrecen envío gratuito.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CONCLUSIONES -->
+    <!-- ========================= -->
+
+    <section id="conclusiones" class="conclusions">
+
+        <h2>Conclusiones Generales</h2>
+
+        <div class="conclusion-card">
+
+            <ul>
+
+                <li>
+                    Buenos Aires concentra la mayor actividad comercial
+                    del marketplace.
+                </li>
+
+                <li>
+                    Las categorías tecnológicas presentan los precios
+                    promedio más elevados.
+                </li>
+
+                <li>
+                    El envío gratuito es una estrategia ampliamente utilizada.
+                </li>
+
+                <li>
+                    Las marcas líderes en ventas no necesariamente
+                    son las más costosas.
+                </li>
+
+                <li>
+                    El marketplace muestra una amplia diversidad
+                    de segmentos y comportamientos de consumo.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <p>
+            Proyecto de Data Analytics desarrollado por
+            Celena Gómez.
+        </p>
+
+        <p>
+            Los datos utilizados tienen fines exclusivamente educativos
+            y de portfolio.
+        </p>
+
+    </footer>
+
+    <button id="topBtn">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

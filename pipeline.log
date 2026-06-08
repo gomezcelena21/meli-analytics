@@ -1,0 +1,73 @@
+2026-06-04 23:24:37,875 [INFO] ==================================================
+2026-06-04 23:24:37,876 [INFO] PIPELINE INICIADO — Query: 'celular'
+2026-06-04 23:24:37,876 [INFO] ==================================================
+2026-06-04 23:24:37,876 [INFO] Iniciando extracción para query: 'celular' | Max items: 1000
+2026-06-04 23:24:37,876 [INFO]   → Fetching página: offset=0
+2026-06-04 23:24:38,512 [ERROR] HTTP Error en offset 0: 403 Client Error: Forbidden for url: https://api.mercadolibre.com/sites/MLA/search?q=celular&offset=0&limit=50
+2026-06-04 23:24:38,513 [WARNING] Respuesta vacía en offset 0. Deteniendo.
+2026-06-04 23:24:38,513 [INFO] Extracción finalizada. Total de productos: 0
+2026-06-04 23:24:38,513 [ERROR] No se obtuvieron datos. Verificá la query o la conexión.
+2026-06-04 23:31:25,731 [INFO] ==================================================
+2026-06-04 23:31:25,750 [INFO] PIPELINE INICIADO — Query: 'celular'
+2026-06-04 23:31:25,750 [INFO] ==================================================
+2026-06-04 23:31:25,750 [INFO] Iniciando extracción para query: 'celular' | Max items: 1000
+2026-06-04 23:31:25,750 [INFO]   → Fetching página: offset=0
+2026-06-04 23:31:26,237 [ERROR] HTTP Error en offset 0: 403 Client Error: Forbidden for url: https://api.mercadolibre.com/sites/MLA/search?q=celular&offset=0&limit=50
+2026-06-04 23:31:26,238 [WARNING] Respuesta vacía en offset 0. Deteniendo.
+2026-06-04 23:31:26,238 [INFO] Extracción finalizada. Total de productos: 0
+2026-06-04 23:31:26,238 [ERROR] No se obtuvieron datos. Verificá la query o la conexión.
+2026-06-05 01:25:25,907 [INFO] ==================================================
+2026-06-05 01:25:25,908 [INFO] PIPELINE INICIADO — Query: 'celular'
+2026-06-05 01:25:25,920 [INFO] ==================================================
+2026-06-05 01:25:25,920 [INFO] Iniciando extracción para query: 'celular' | Max items: 1000
+2026-06-05 01:25:25,920 [INFO]   → Fetching página: offset=0
+2026-06-05 01:25:26,701 [INFO] Access token obtenido correctamente.
+2026-06-05 01:25:27,085 [ERROR] HTTP Error en offset 0: 403 Client Error: Forbidden for url: https://api.mercadolibre.com/sites/MLA/search?q=celular&offset=0&limit=50
+2026-06-05 01:25:27,086 [WARNING] Respuesta vacía en offset 0. Deteniendo.
+2026-06-05 01:25:27,086 [INFO] Extracción finalizada. Total de productos: 0
+2026-06-05 01:25:27,086 [ERROR] No se obtuvieron datos. Verificá la query o la conexión.
+2026-06-06 00:36:02,659 [INFO] ==================================================
+2026-06-06 00:36:02,685 [INFO] PIPELINE INICIADO — Query: 'celular'
+2026-06-06 00:36:02,709 [INFO] ==================================================
+2026-06-06 00:36:02,709 [INFO] Iniciando extracción para query: 'celular' | Max items: 1000
+2026-06-06 00:36:02,709 [INFO]   → Fetching página: offset=0
+2026-06-06 00:36:05,612 [INFO] Access token obtenido correctamente.
+2026-06-06 00:36:06,075 [ERROR] HTTP Error en offset 0: 403 Client Error: Forbidden for url: https://api.mercadolibre.com/sites/MLA/search?q=celular&offset=0&limit=50
+2026-06-06 00:36:06,076 [WARNING] Respuesta vacía en offset 0. Deteniendo.
+2026-06-06 00:36:06,077 [INFO] Extracción finalizada. Total de productos: 0
+2026-06-06 00:36:06,077 [ERROR] No se obtuvieron datos. Verificá la query o la conexión.
+2026-06-06 01:00:29,682 [INFO] ==================================================
+2026-06-06 01:00:29,692 [INFO] PIPELINE INICIADO — Archivo: 'data/meli_notebooks_2026.csv'
+2026-06-06 01:00:29,692 [INFO] ==================================================
+2026-06-06 01:00:29,692 [INFO] Cargando datos desde: data/meli_notebooks_2026.csv
+2026-06-06 01:00:30,516 [INFO] Datos cargados correctamente. Shape: (500, 28)
+2026-06-06 01:00:30,517 [INFO] Limpiando DataFrame...
+2026-06-06 01:00:30,902 [INFO] Filas después de limpieza: 500
+2026-06-06 01:00:31,568 [INFO] Summary exportado: data\summary_by_brand.csv
+2026-06-06 01:00:31,775 [INFO] PIPELINE FINALIZADO ✓
+2026-06-06 01:11:29,036 [INFO] ==================================================
+2026-06-06 01:11:29,062 [INFO] PIPELINE INICIADO — Archivo: 'data/meli_notebooks_2026.csv'
+2026-06-06 01:11:29,062 [INFO] ==================================================
+2026-06-06 01:11:29,062 [INFO] Cargando datos desde: data/meli_notebooks_2026.csv
+2026-06-06 01:11:29,599 [INFO] Datos cargados correctamente. Shape: (500, 28)
+2026-06-06 01:11:29,599 [INFO] Limpiando DataFrame...
+2026-06-06 01:11:29,963 [INFO] Filas después de limpieza: 500
+2026-06-06 01:11:30,972 [INFO] Summary exportado: data\summary_by_brand.csv
+2026-06-06 01:11:31,929 [INFO] PIPELINE FINALIZADO ✓
+2026-06-06 01:12:01,574 [INFO] ==================================================
+2026-06-06 01:12:01,574 [INFO] PIPELINE INICIADO — Archivo: 'data/meli_marketplace_completo_2026.csv'
+2026-06-06 01:12:01,574 [INFO] ==================================================
+2026-06-06 01:12:01,574 [INFO] Cargando datos desde: data/meli_marketplace_completo_2026.csv
+2026-06-06 01:12:01,615 [INFO] Datos cargados correctamente. Shape: (2000, 22)
+2026-06-06 01:12:01,615 [INFO] Limpiando DataFrame...
+2026-06-06 01:12:01,622 [INFO] Filas después de limpieza: 2000
+2026-06-06 01:12:01,651 [INFO] Summary exportado: data\summary_by_brand.csv
+2026-06-06 01:20:20,192 [INFO] ==================================================
+2026-06-06 01:20:20,192 [INFO] PIPELINE INICIADO — data/meli_marketplace_completo_2026.csv
+2026-06-06 01:20:20,192 [INFO] ==================================================
+2026-06-06 01:20:20,193 [INFO] Cargando datos desde: data/meli_marketplace_completo_2026.csv
+2026-06-06 01:20:20,389 [INFO] Datos cargados. Shape: (2000, 22)
+2026-06-06 01:20:20,389 [INFO] Limpiando DataFrame...
+2026-06-06 01:20:20,450 [INFO] Filas después de limpieza: 2000
+2026-06-06 01:20:20,828 [INFO] Summary exportado: data\summary.csv
+2026-06-06 01:20:20,914 [INFO] PIPELINE FINALIZADO ✓
